@@ -1,0 +1,63 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<!DOCTYPE Rule PUBLIC "sailpoint.dtd" "sailpoint.dtd">
+<Rule name="pakkaaa" type="Correlation">
+<Description>Correlates based on a calculated email address.</Description>
+<Signature>
+<Inputs>
+    <Argument name="log"/>
+    <Argument name="cols" type="List"/>
+    <Argument name="record" type="List"/>
+    <Argument name="application"/>
+    <Argument name="schema"/>
+</Inputs>
+</Signature>
+<Source><![CDATA[
+// By Yasas Technologies
+
+import sailpoint.connector.DelimitedFileConnector;
+
+Map returnMap = new HashMap();
+
+// --- Generated Code ---
+  // fdggdgs (List) - From: fdgfsggf with Function: firstValue
+  List fdggdgs = (fdgfsggf != null && !fdgfsggf.isEmpty()) ? fdgfsggf.get(0) : null;
+
+  if (fdgfsggf == fdggdgs) {
+    // ffeef (int) - From: account.getAttribute("First Name")
+    int ffeef = account.getAttribute("First Name");
+    break;
+  }
+  else if (ffeef == hgjghjj) {
+    identity.getAttribute("fullTimePartTime");
+  }
+  else {
+    // fdgfsggf (List) - From: identity.getAttribute("fullTimePartTime")
+    List fdgfsggf = identity.getAttribute("fullTimePartTime");
+  }
+
+  try {
+    // fdgfsggf (List) - From: identity.getAttribute("fullTimePartTime")
+    List fdgfsggf = identity.getAttribute("fullTimePartTime");
+  }
+  catch (Exception e) {
+    // fdggdgs (List) - From: fdgfsggf with Function: firstValue
+    List fdggdgs = (fdgfsggf != null && !fdgfsggf.isEmpty()) ? fdgfsggf.get(0) : null;
+  }
+
+public String fdgsgfh(String fghgh) {
+      // dfgfgh (boolean) - From: identity.getAttribute("endDate")
+      boolean dfgfgh = identity.getAttribute("endDate");
+
+    return fghgh;
+}
+
+
+ // --- Final Result Mapping ---
+ returnMap.put("identityAttributeName", "costCenterReferenceId");
+ returnMap.put("identityAttributeValue", fdgfsggf);
+
+
+return returnMap;
+
+]]></Source>
+</Rule>
